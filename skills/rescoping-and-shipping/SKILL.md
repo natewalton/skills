@@ -20,7 +20,7 @@ Default to rescoping a separable blocker instead of waiting. Ship the thinnest e
 3. **If inseparable:** escalate honestly. Name the owner, exact ask, and why it gates the core. Do not fake or hand-build acceptance evidence.
 4. **Record the cut when authorized:** put the history in a dated comment and rewrite the ticket body as the current plan. For review-only tasks, propose the comment and body change without writing them.
 
-Use `$value-epic-design` to test whether the core reaches a consumer. Use `$systems-review` when the alternative adds non-trivial complexity.
+Use `$spec-design` to test whether the core reaches a consumer. Use `$general-systems` when the alternative adds non-trivial complexity.
 
 ## Anti-patterns
 
