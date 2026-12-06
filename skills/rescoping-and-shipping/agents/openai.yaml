@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rescoping and Shipping"
+  short_description: "Ship the valuable core and split blocked extras"
+  default_prompt: "Use $rescoping-and-shipping to isolate the valuable core and remove non-core blockers."
